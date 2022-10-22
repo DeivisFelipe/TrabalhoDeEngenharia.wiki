@@ -1,17 +1,16 @@
 # Documento de Visão  
 
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-|1.0||
-  
 ## 1. Objetivo  
-_O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
-A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
-O Documento de Visão documenta as necessidades e funcionalidades do sistema_
+_Desenvolver um software desktop e mobile que auxilie enfermeiras e tecnicos durante todas as etapas do Processo de Enfermagem para hipertensão arterial, i.e. entrevista pessoal, avaliação clínica, cálculo de risco cardiovascular e diagnóstico de enfermagem. O software automatizará o preenchimento de campos que podem ser deduzidos a partir de outros e apresentará guias em momentos-chave, com o objetivo de ajudar enfermeiras menos experientes. Além disso, a aplicação será responsável pelo registro, em um banco de dados relacional, das informações coletadas, para posterior análise de dados._
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
+_O Processo de Enfermagem para hipertensão arterial requer um sistema em que se possa registrar as informações coletadas, acessá-las a qualquer momento e gerar o diagnóstico do paciente. Assim, é necessário que um software capaz de automatizar esses processos seja desenvolvido._
+
+_Embora haja softwares similares para o levantamento de informações sobre pacientes em geral, esses não se adéquam bem ao Processo de Enfermagem específico para indivíduos com hipertensão arterial, de forma que muitos procedimentos que poderiam ser automatizados, como o cálculo de risco cardiovascular, não o são. Isso desvia a atenção do usuário, cujo foco principal deve ser a condução da entrevista e avaliações clínicas do paciente._
+
+_Além disso, muitos desses softwares foram desenvolvidos unicamente para desktops, o que não condiz com as necessidades do Processo de Enfermagem, visto que, durante a avaliação clínica do paciente, o usuário terá de se movimentar várias vezes a fim de registrar as informações coletadas, o que é bastante inconveniente, dada a quantidade de procedimentos clínicos._
+
+_Portanto, há dois grandes problemas com os softwares atualmente disponíveis: primeiro, esses softwares não foram desenvolvidos especificamente para o Processo de Enfermagem de hipertensão arterial; segundo, as plataformas para as quais eles foram exclusivamente desenvolvidos geram inconveniências durante a avaliação clínica._
 
 
 O problema de|**DESCREVER O PROBLEMA** 
