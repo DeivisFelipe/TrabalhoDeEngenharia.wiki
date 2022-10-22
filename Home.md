@@ -4,6 +4,9 @@ Grupo: Os Engenheiros
 
 Integrantes do Grupo: 
 * Deivis Felipe Guerreiro Fagundes
+* Eduardo Silveira
+* Flávio Borin
+* Matheus Machado
 
 Data: 21/10/2022
 
