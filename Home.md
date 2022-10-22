@@ -14,7 +14,7 @@ Tema: Desenvolvimento de um plataforma para assistência de enfermagem ao(à) us
 
 
 # Documentação do Sistema  
- - [Documento de Visão](./documento_visao)
+ - [Documento de Visão](./documento_de_visao)
  - [Glossário](./glossario)
  - [Diagrama de casos de uso](./diagrama-caso-de-uso)
  - [Diagrama de atividade](./diagrama-atividade)
